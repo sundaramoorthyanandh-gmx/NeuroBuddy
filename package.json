@@ -1,0 +1,18 @@
+{
+  "name": "neurobuddy",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/ui-web",
+    "apps/api-core",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:ui": "npm run dev --workspace=apps/ui-web",
+    "dev:api": "npm run dev --workspace=apps/api-core",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
